@@ -9,7 +9,7 @@
     <img src="https://img.shields.io/github/license/nginxleafs/ruffier" alt="License">
   </a>
   <a href="https://www.python.org/">
-    <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=#3776AB" alt="Built with Python">
+    <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=white" alt="Built with Python">
   </a>
   <a href="https://kivy.org/">
     <img src="https://img.shields.io/badge/Kivy-00AEEF?logo=kivy&logoColor=gray" alt="Kivy">
@@ -39,19 +39,8 @@
 ```
 
 ## Screenshots
-  <details>Screenshot1</details>   
-  <summary>
-  
-    ![Screenshot1](docs/showcase1.png)
-  
-  </summary>
-
-  <details>Screenshot2</details>
-  <summary>
-  
-    ![Screenshot](docs/showcase2.png)
-
-  </summary>
+  ![Screenshot1](docs/showcase1.png)
+  ![Screenshot2](docs/showcase2.png)
 
 ## Language
   The used language in application is Russian, since it was originally made for russian people. 
