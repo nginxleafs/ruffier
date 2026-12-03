@@ -27,4 +27,5 @@ class Application(App):
         return self.sm
 
 
-Application().run()
+if __name__ == "__main__":
+    Application().run()
